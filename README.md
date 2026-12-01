@@ -1,4 +1,4 @@
-<h1 align="center">Salut 👋, je suis Stéphane</h1>
+<h1 align="center">Salut 👋, je suis Stéphen</h1>
 <h3 align="center">Développeur front-end passionné, originaire de Côte d'Ivoire</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=oulayeevariste&label=Profile%20views&color=0e75b6&style=flat" alt="oulayeevariste" /> </p>
